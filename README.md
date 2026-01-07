@@ -1,9 +1,4 @@
 
-<<<<<<< HEAD
-Anggota Kelompok:
-- Rayna Dea Kirana XI PPLG 1 (24)
-- Adel Fitri Rahmasari XI PPLG 1 (03)
-
 Penjelasan Aplikasi:
 Aplikasi catatan sederhana yang memungkinkan pengguna untuk membuat, membaca, mengedit, dan menghapus catatan. Dibuat dengan Flutter untuk tugas praktikum sekolah.
 
@@ -27,16 +22,3 @@ Teknologi yang Digunakan:
 - Flutter SDK sudah terinstall di komputer
 - Android Studio atau VS Code 
 - Emulator Android atau HP Android
-
-Langkah-langkah:
-1. Download Project dari GitHub
-   ```bash
-   git clone https://github.com/raynadea22/flutter_note_app.git
-   cd flutter_note_app
-   
-2. Clone repository ini, masuk ke folder project, jalankan `flutter pub get` untuk install dependencies, lalu ketik `flutter run` untuk menjalankan aplikasi di emulator atau device Android yang terhubung.
-"# app_notes" 
-"# note_app" 
-=======
->>>>>>> a3ae29719aa26092f5f9d6df9d75385ce10e4f8c
-"# app_note" 
